@@ -1,115 +1,151 @@
 
 <div align="center">
 
-# Aman Kumar Jha
+# AMAN KUMAR JHA
 
-### AI/ML Enthusiast · B.Tech AIML Student
+<sub>AI / ML ENTHUSIAST · DEVELOPER IN PROGRESS</sub>
 
-`Building • Learning • Exploring AI`
+<br>
+
+<img src="https://img.shields.io/badge/BUILDING-AI%20PROJECTS-8b5cf6?style=flat-square">
+<img src="https://img.shields.io/badge/LEARNING-PYTHON-ec4899?style=flat-square">
+<img src="https://img.shields.io/badge/FOCUS-CORE%20CS-6366f1?style=flat-square">
 
 </div>
 
-<div align="center">
+<br>
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td width="50%" align="center">
 
-## 01 — ABOUT ME
+<a href="#about-me">
+<img src="https://img.shields.io/badge/01-ABOUT%20ME-161b22?style=for-the-badge&labelColor=7c3aed" />
+</a>
 
-**WHO I AM · WHAT I LEARN · WHY I BUILD**
+<br><br>
 
-[ ENTER ](https://github.com/amanjha-x07)
+### WHO I AM
 
-Learning AI, Machine Learning,
-Python and Computer Science.
+<sub>MY JOURNEY · MY SKILLS · MY VISION</sub>
+
+<br><br>
+
+Learning, building and exploring
+the world of Artificial Intelligence.
+
+<br><br>
+
+<a href="#about-me">↗ DISCOVER</a>
 
 </td>
 
-<td align="center" width="50%">
+<td width="50%" align="center">
 
-## 02 — PROJECTS
+<a href="#projects">
+<img src="https://img.shields.io/badge/02-PORTFOLIO-161b22?style=for-the-badge&labelColor=db2777" />
+</a>
 
-**PROJECTS · EXPERIMENTS · CREATIVE WORK**
+<br><br>
 
-[ EXPLORE ](https://github.com/amanjha-x07?tab=repositories)
+### WHAT I BUILD
 
-Explore my projects,
-experiments and learning journey.
+<sub>PROJECTS · IDEAS · EXPERIMENTS</sub>
+
+<br><br>
+
+From learning projects to
+AI-powered applications.
+
+<br><br>
+
+<a href="#projects">↗ EXPLORE</a>
 
 </td>
 </tr>
 </table>
 
+---
+
+<div align="center">
+
+<sub>THE JOURNEY OF A DEVELOPER — ONE STEP AT A TIME.</sub>
+
+</div>
+
+---
+
+<a id="about-me"></a>
+
+## 01 / About Me
+
+> Exploring technology. Building ideas. Growing every day.
+
+- 🎓 B.Tech — Artificial Intelligence & Machine Learning
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🐍 Learning Python and programming fundamentals
+- 🧠 Practicing Data Structures & Algorithms
+- ⚙️ Exploring Core Computer Science
+- 🚀 My goal is to become an AI Engineer
+
+---
+
+## 02 / Tech & Learning
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/AI%2FML-8b5cf6?style=for-the-badge">
+<img src="https://img.shields.io/badge/DSA-ec4899?style=for-the-badge">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+
+</div>
+
+---
+
+<a id="projects"></a>
+
+## 03 / Selected Projects
+
+### ✦ StudyMate AI
+
+<sub>AI · EDUCATION · LEARNING</sub>
+
+An AI-powered learning assistant designed to help students understand concepts, solve academic questions, create smart notes and practice with quizzes.
+
+**Highlights**
+
+- AI-powered concept explanations
+- Question solving
+- Smart Notes
+- Quiz and Adaptive Practice
+
+<a href="https://github.com/amanjha-x07/studymate-ai-project">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github">
+</a>
+
+---
+
+## 04 / GitHub
+
+<div align="center">
+
+<a href="https://github.com/amanjha-x07">
+<img src="https://img.shields.io/badge/PROFILE-amanjha--x07-8b5cf6?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="https://github.com/amanjha-x07?tab=repositories">
+<img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-db2777?style=for-the-badge">
+</a>
+
 </div>
 
 ---
 
 <div align="center">
 
-### The journey of learning — one project at a time.
+### CODE · LEARN · BUILD · REPEAT
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 B.Tech student in Artificial Intelligence & Machine Learning
-- 🤖 Interested in AI, Machine Learning and intelligent systems
-- 🌱 Learning Python, DSA and core Computer Science
-- 🔨 Building projects to learn by doing
-- 🎯 Working towards becoming an AI Engineer
-
----
-
-## 🚀 Featured Project
-
-### StudyMate AI
-
-An AI-powered learning assistant designed to help students understand concepts, solve questions, create smart notes and practice through quizzes.
-
-- AI-powered learning assistance
-- Concept explanations and problem solving
-- Smart notes and quizzes
-- Adaptive learning experience
-
-[View my repositories](https://github.com/amanjha-x07?tab=repositories)
-
----
-
-## 🧰 Tech & Learning
-
-<div align="center">
-
-| Learning | Focus |
-|---|---|
-| Python | Programming fundamentals |
-| DSA | Problem solving |
-| AI / ML | Artificial Intelligence |
-| Git & GitHub | Version control |
-| Core CS | Computer Science fundamentals |
-
-</div>
-
----
-
-## 📈 GitHub
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-amanjha--x07-181717?style=for-the-badge&logo=github)](https://github.com/amanjha-x07)
-
-[![Repositories](https://img.shields.io/badge/Explore-My_Repositories-blue?style=for-the-badge)](https://github.com/amanjha-x07?tab=repositories)
-
-</div>
-
----
-
-<div align="center">
-
-### Code. Learn. Build. Repeat.
-
-*Thanks for visiting my profile!*
+<sub>Thanks for visiting my corner of GitHub.</sub>
 
 </div>
