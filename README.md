@@ -1,151 +1,531 @@
-
 <div align="center">
 
-# AMAN KUMAR JHA
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2500&pause=900&color=AE2448&center=true&vCenter=true&width=900&lines=AMAN+KUMAR+JHA;Artificial+Intelligence+%26+Machine+Learning;Turning+Ideas+Into+Reality;Curious+Mind.+Creative+Builder.;Learning+Python+%26+Java;Building+Projects;Code+With+Purpose.+Build+With+Passion.;Think.+Create.+Innovate.;The+Journey+Never+Stops.;%EA%AB%9D." alt="Animated Introduction"/>
 
-<sub>AI / ML ENTHUSIAST · DEVELOPER IN PROGRESS</sub>
-
-<br>
-
-<img src="https://img.shields.io/badge/BUILDING-AI%20PROJECTS-8b5cf6?style=flat-square">
-<img src="https://img.shields.io/badge/LEARNING-PYTHON-ec4899?style=flat-square">
-<img src="https://img.shields.io/badge/FOCUS-CORE%20CS-6366f1?style=flat-square">
-
-</div>
-
-<br>
+<br/><br/><br/>
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td align="center" width="50%">
 
-<a href="#about-me">
-<img src="https://img.shields.io/badge/01-ABOUT%20ME-161b22?style=for-the-badge&labelColor=7c3aed" />
+<img src="https://img.shields.io/badge/01-09090B?style=for-the-badge&labelColor=AE2448&color=09090B"/>
+
+<br/><br/>
+
+# ABOUT ME
+
+<sub>WHO I AM · WHAT I BUILD · WHY I CODE</sub>
+
+<br/><br/><br/>
+
+<a href="https://about-78d8rao1t-amanjha-x07.vercel.app/">
+<img src="https://img.shields.io/badge/◉%20ENTER-FFFFFF?style=for-the-badge&logoColor=000000"/>
 </a>
 
-<br><br>
+<br/><br/><br/>
 
-### WHO I AM
+My story, skills,<br/>
+interests & developer journey.
 
-<sub>MY JOURNEY · MY SKILLS · MY VISION</sub>
-
-<br><br>
-
-Learning, building and exploring
-the world of Artificial Intelligence.
-
-<br><br>
-
-<a href="#about-me">↗ DISCOVER</a>
+<br/><br/>
 
 </td>
 
-<td width="50%" align="center">
+<td align="center" width="50%">
 
-<a href="#projects">
-<img src="https://img.shields.io/badge/02-PORTFOLIO-161b22?style=for-the-badge&labelColor=db2777" />
+<img src="https://img.shields.io/badge/02-09090B?style=for-the-badge&labelColor=AE2448&color=09090B"/>
+
+<br/><br/>
+
+# PORTFOLIO
+
+<sub>PROJECTS · EXPERIMENTS · CREATIVE WORK</sub>
+
+<br/><br/><br/>
+
+<a href="https://amanjha-x07.github.io/aman-portfolio/">
+<img src="https://img.shields.io/badge/▲%20EXPLORE-FFFFFF?style=for-the-badge&logoColor=000000"/>
 </a>
 
-<br><br>
+<br/><br/><br/>
 
-### WHAT I BUILD
+Selected projects,<br/>
+experiments & live work.
 
-<sub>PROJECTS · IDEAS · EXPERIMENTS</sub>
-
-<br><br>
-
-From learning projects to
-AI-powered applications.
-
-<br><br>
-
-<a href="#projects">↗ EXPLORE</a>
+<br/><br/>
 
 </td>
 </tr>
 </table>
 
----
+<br/><br/><br/>
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=AE2448&height=2&width=100%"/>
 
-<sub>THE JOURNEY OF A DEVELOPER — ONE STEP AT A TIME.</sub>
+<br/><br/>
 
-</div>
+<sub>
+Two sides of the same developer.
+<br/>
+The person behind the code · The work beyond the code.
+</sub>
 
----
+<br/><br/>
 
-<a id="about-me"></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=1000&color=AE2448&center=true&vCenter=true&width=700&lines=PERSONAL+HQ;MY+WORK.+MY+STORY.+MY+WORLD." alt="Personal HQ"/>
 
-## 01 / About Me
-
-> Exploring technology. Building ideas. Growing every day.
-
-- 🎓 B.Tech — Artificial Intelligence & Machine Learning
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🐍 Learning Python and programming fundamentals
-- 🧠 Practicing Data Structures & Algorithms
-- ⚙️ Exploring Core Computer Science
-- 🚀 My goal is to become an AI Engineer
-
----
-
-## 02 / Tech & Learning
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/AI%2FML-8b5cf6?style=for-the-badge">
-<img src="https://img.shields.io/badge/DSA-ec4899?style=for-the-badge">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+<br/><br/>
 
 </div>
 
+<div align="center">
+
+## 🚀 My AI & Developer Journey
+
+<blockquote>
+  <b>Aman Kumar Jha</b> — B.Tech AIML Student, exploring Artificial Intelligence, learning programming and building projects.
+</blockquote>
+
+<br/>
+
+### 💡 Why Follow My Journey?
+
+<table>
+  <tr>
+    <td>📚</td>
+    <td><b>Continuous Learning</b><br/>Exploring Python, Java, DSA and Core Computer Science</td>
+  </tr>
+  <tr>
+    <td>🤖</td>
+    <td><b>AI & ML Exploration</b><br/>Learning and experimenting with AI-powered applications</td>
+  </tr>
+  <tr>
+    <td>🚀</td>
+    <td><b>Building Projects</b><br/>Turning ideas into practical projects and sharing my progress</td>
+  </tr>
+</table>
+
+<br/>
+
+✨ **Follow my journey and let's learn, build and grow together!** ✨
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/amanjha-x07/amanjha-x07/main/Add%20AI-themed%20profile%20banner.png" width="100%" alt="Aman Kumar Jha AI Banner" />
+
+</div>
+
+<!-- SECTION: ABOUT ME -->
+
+<div align="left">
+
+## `01` — WHO I AM
+
+I'm **Aman Kumar Jha**, a **B.Tech Artificial Intelligence & Machine Learning student** interested in technology, programming, and Artificial Intelligence.
+
+I enjoy exploring how technology works and learning how to turn ideas into practical applications.
+
+I'm continuously learning, experimenting, and improving my programming skills.
+
+**My approach is simple: Learn deeply. Build consistently. Improve every day.**
+
+<br/>
+
 ---
 
-<a id="projects"></a>
+## `02` — WHAT I BUILD
 
-## 03 / Selected Projects
+```text
+PROGRAMMING       →  Python / Java
+FUNDAMENTALS      →  Programming Logic / OOP
+CORE CS           →  DSA / Operating Systems / COA
+AI & ML           →  Exploring Artificial Intelligence
+PROJECTS          →  StudyMate AI / Learning Projects
+```
 
-### ✦ StudyMate AI
+I enjoy exploring new technologies and building projects that help me apply what I learn.
 
-<sub>AI · EDUCATION · LEARNING</sub>
+**From understanding concepts to creating practical solutions — every project is a learning experience.**
 
-An AI-powered learning assistant designed to help students understand concepts, solve academic questions, create smart notes and practice with quizzes.
-
-**Highlights**
-
-- AI-powered concept explanations
-- Question solving
-- Smart Notes
-- Quiz and Adaptive Practice
-
-<a href="https://github.com/amanjha-x07/studymate-ai-project">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github">
-</a>
+<br/>
 
 ---
 
-## 04 / GitHub
+## `03` — HOW I WORK
+
+<table>
+<tr>
+<td width="25%" align="center">
+
+### `01`
+
+**LEARN**
+
+<sub>
+Understand the<br/>
+fundamentals.
+</sub>
+
+</td>
+
+<td width="25%" align="center">
+
+### `02`
+
+**EXPLORE**
+
+<sub>
+Discover new ideas<br/>
+and technologies.
+</sub>
+
+</td>
+
+<td width="25%" align="center">
+
+### `03`
+
+**BUILD**
+
+<sub>
+Turn knowledge<br/>
+into projects.
+</sub>
+
+</td>
+
+<td width="25%" align="center">
+
+### `04`
+
+**IMPROVE**
+
+<sub>
+Learn from mistakes<br/>
+and grow continuously.
+</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
+## `04` — BEYOND THE CODE
+
+For me, technology is not just about writing code.
+
+It's about curiosity, creativity, problem-solving, and discovering new possibilities.
+
+I believe every challenge is an opportunity to learn something new and every small step contributes to bigger progress.
+
+**Think. Create. Innovate.**
+
+<br/>
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=AE2448&center=true&vCenter=true&width=700&lines=KEEP+BUILDING.;KEEP+BREAKING.;KEEP+LEARNING.;KEEP+MOVING." alt="Keep Building"/>
+
+</div>
+
+</div>
+
+<!-- TECH STACK -->
+
+<div align="center">
+
+# ⚡ ENGINEERING STACK
+
+<sub><b>Languages, tools and concepts I'm learning and exploring.</b></sub>
+
+<br/>
+<br/>
+
+<table>
+<tr>
+
+<td align="center" width="33%">
+
+### 🧠 PROGRAMMING
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,java&theme=dark" />
+
+<br/><br/>
+
+<code>Python</code> <code>Java</code>
+
+</td>
+
+<td align="center" width="33%">
+
+### 🤖 AI & ML
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+
+<br/><br/>
+
+<code>Artificial Intelligence</code><br/>
+<code>Machine Learning</code>
+
+</td>
+
+<td align="center" width="33%">
+
+### 🧩 COMPUTER SCIENCE
+
+<br/><br/>
+
+<code>DSA</code><br/>
+<code>OOP</code><br/>
+<code>Operating Systems</code><br/>
+<code>Computer Organization</code>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center">
+
+### 🛠️ DEVELOPMENT TOOLS
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
+
+<br/><br/>
+
+<code>VS Code</code> <code>Git</code> <code>GitHub</code>
+
+</td>
+
+<td align="center">
+
+### 🚀 PROJECTS
+
+<br/><br/>
+
+<code>StudyMate AI</code><br/>
+<code>Python Projects</code><br/>
+<code>Learning Projects</code>
+
+</td>
+
+<td align="center">
+
+### 📚 LEARNING
+
+<br/><br/>
+
+<code>Problem Solving</code><br/>
+<code>Programming Logic</code><br/>
+<code>AI Concepts</code><br/>
+<code>Continuous Learning</code>
+
+</td>
+
+</tr>
+</table>
+
+<br/>
+
+---
+
+### 🔗 DEVELOPMENT FLOW
+
+<br/>
+
+`LEARN`
+  →
+`PLAN`
+  →
+`CODE`
+  →
+`BUILD`
+  →
+`IMPROVE`
+
+<br/>
+<br/>
+
+<sub>
+<strong>Programming</strong>
+&nbsp; • &nbsp;
+<strong>Problem Solving</strong>
+&nbsp; • &nbsp;
+<strong>Artificial Intelligence</strong>
+&nbsp; • &nbsp;
+<strong>Project Development</strong>
+</sub>
+
+<br/>
+<br/>
+
+---
+
+### 🚀 CURRENTLY BUILDING
+
+<br/>
+
+`Programming Skills` &nbsp; `AI Projects` &nbsp; `Core CS Knowledge`
+
+<br/>
+<br/>
+
+<sub>From <b>Learning</b> → <b>Experimenting</b> → <b>Building</b></sub>
+
+</div>
+
+<!-- END TECH STACK -->
+
+<!-- ====== PROJECTS ====== -->
+
+<div align="center">
+
+## ⚡ PROJECT ARSENAL
+
+<br/>
+
+<!-- ====== FEATURED PROJECTS ====== -->
+
+### 🔥 Featured
+
+| Project | Stack | Links |
+|---------|-------|-------|
+| 🤖 **StudyMate AI** | React, TypeScript, Gemini AI, Firebase, Node.js | [📁 Repository](https://github.com/amanjha-x07/studymate-ai-project) · [🌐 Live](https://studymate-ai-7tkj.onrender.com) |
+| 🐍 **Python Learning** | Python, Functions, Data Structures | [📁 Repository](https://github.com/amanjha-x07/python-learning) |
+| 💻 **Personal Portfolio** | Web Development | [📁 Repository](https://github.com/amanjha-x07/aman-portfolio) · [🌐 Live](https://amanjha-x07.github.io/aman-portfolio/) |
+
+<br/>
+
+<!-- ====== ALL PROJECTS ====== -->
+
+<details>
+<summary><b>📦 Explore My Projects</b></summary>
+
+<br/>
+
+| Project | Description | Repository |
+|---------|-------------|------------|
+| 🤖 StudyMate AI | Multilingual AI learning assistant | [View](https://github.com/amanjha-x07/studymate-ai-project) |
+| 🐍 Python Learning | Python practice programs and mini projects | [View](https://github.com/amanjha-x07/python-learning) |
+| 💻 Personal Portfolio | My personal developer portfolio | [View](https://github.com/amanjha-x07/aman-portfolio) |
+
+</details>
+
+</div>
+
+<!-- ====== END PROJECTS ====== -->
+
+<!-- ====== GITHUB STATS ====== -->
+
+<div align="center">
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=amanjha-x07&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false&bg_color=010101&title_color=AE2448&text_color=F1F1F1&icon_color=AE2448&show_icons=true" width="32%" />
+
+<br/>
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=amanjha-x07&theme=github-dark&hide_border=true&stroke=white&background=010101&ring=AE2448&fire=AE2448&currStreakNum=AE2448&sideNums=AE2448&currStreakLabel=F1F1F1&sideLabels=F1F1F1&dates=F1F1F1" width="32%" />
+
+<br/>
+<br/>
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=amanjha-x07&theme=github_dark&hide_border=true&layout=compact&bg_color=010101&title_color=F1F1F1&text_color=8b949e&langs_count=6" width="25%" />
+
+</div>
+
+<!-- ====== END GITHUB STATS ====== -->
+
+<!-- ====== ACHIEVEMENTS UNLOCKED ====== -->
+
+## 🏆 ACHIEVEMENTS UNLOCKED
+
+<div align="center">
+
+<img src="https://github-profile-trophy.screw-hand.vercel.app/?username=amanjha-x07&theme=dark_dimmed&no-bg=true&no-frame=true&row=1&column=6&margin-w=8&margin-h=8" width="85%" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<code>🏆 TROPHY_CASE: GROWING WITH EVERY CONTRIBUTION 🏆</code>
+
+</div>
+
+<!-- ====== END ACHIEVEMENTS ====== -->
+
+---
+
+
+<!-- ====== LET'S CONNECT ====== -->
+
+<div align="center">
+
+# ✦ LET'S CONNECT
+
+<br/>
 
 <a href="https://github.com/amanjha-x07">
-<img src="https://img.shields.io/badge/PROFILE-amanjha--x07-8b5cf6?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/GITHUB-111113?style=for-the-badge&logo=github&logoColor=white&color=AE2448"/>
 </a>
 
-<a href="https://github.com/amanjha-x07?tab=repositories">
-<img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-db2777?style=for-the-badge">
+<a href="https://www.linkedin.com/in/aman-kumar-jha07">
+<img src="https://img.shields.io/badge/LINKEDIN-111113?style=for-the-badge&logo=linkedin&logoColor=white&color=AE2448"/>
 </a>
+
+<a href="https://x.com/amanjha_x07">
+<img src="https://img.shields.io/badge/X-111113?style=for-the-badge&logo=x&logoColor=white&color=AE2448"/>
+</a>
+
+<a href="https://about-78d8rao1t-amanjha-x07.vercel.app/">
+<img src="https://img.shields.io/badge/ABOUT_ME-111113?style=for-the-badge&logo=googlechrome&logoColor=white&color=AE2448"/>
+</a>
+
+<a href="https://amanjha-x07.github.io/aman-portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-111113?style=for-the-badge&logo=vercel&logoColor=white&color=AE2448"/>
+</a>
+
+<br/><br/>
 
 </div>
 
----
+<!-- ====== END LET'S CONNECT ====== -->
+
+
+<!-- ====== GITHUB CONTRIBUTION CITY ====== -->
 
 <div align="center">
 
-### CODE · LEARN · BUILD · REPEAT
+## 🌆 MY GITHUB CONTRIBUTION CITY
 
-<sub>Thanks for visiting my corner of GitHub.</sub>
+<img src="https://raw.githubusercontent.com/amanjha-x07/amanjha-x07/main/dist/gitworld.svg" width="100%" alt="Aman's GitHub Contribution City"/>
+
+<br/>
+
+<code>BUILD • COMMIT • CREATE • REPEAT</code>
 
 </div>
+
+<!-- ====== END GITHUB CONTRIBUTION CITY ====== -->
+
+
+
+
+
+
+
