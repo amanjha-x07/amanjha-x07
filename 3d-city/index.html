@@ -1,135 +1,73 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#09070b">
-<title>Aman Jha — 3D Contribution City</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050914">
+<title>Aman Jha — Floating Contribution Island</title>
 <style>
-:root{color-scheme:dark;--bg:#09070b;--red:#ff3b32;--gold:#ffad42;--muted:#a99da4}
-*{box-sizing:border-box}
-html,body{margin:0;width:100%;height:100%;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#251016 0%,#100a10 45%,#070609 100%);font-family:Inter,system-ui,Segoe UI,sans-serif;color:#fff}
-#scene{position:fixed;inset:0}
-canvas{display:block;width:100%;height:100%}
-.hud{position:fixed;z-index:2;pointer-events:none;inset:0;padding:clamp(18px,3vw,42px);display:flex;flex-direction:column;justify-content:space-between}
-.top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
-.brand{max-width:580px}
-.eyebrow{font-size:11px;letter-spacing:.28em;color:var(--gold);font-weight:800;text-transform:uppercase}
-h1{font-size:clamp(27px,4vw,54px);line-height:1.02;margin:10px 0 8px;letter-spacing:-.04em}
-.sub{color:#c9bbc2;font-size:clamp(12px,1.4vw,15px);letter-spacing:.04em}
-.stats{border:1px solid #71302d;background:#100b10cc;backdrop-filter:blur(12px);padding:15px 19px;border-radius:13px;box-shadow:0 0 32px #ff301b22;min-width:190px}
-.stats small{display:block;color:var(--muted);letter-spacing:.15em;font-size:10px;text-transform:uppercase}
-#total{font-size:clamp(28px,4vw,42px);font-weight:800;color:#ffb04a;margin-top:4px}
-.bottom{display:flex;align-items:end;justify-content:space-between;gap:20px}
-.note{color:#c8b9c1;font-size:12px;line-height:1.6;max-width:460px;text-shadow:0 2px 8px #000}
-.controls{display:flex;gap:8px;pointer-events:auto}
-button{background:#160d13dd;border:1px solid #7e302e;color:#f6d9d4;border-radius:999px;padding:10px 15px;font-size:12px;cursor:pointer}
-button:hover{background:#39151a;border-color:#ff5540}
-.loading{position:fixed;z-index:4;inset:0;display:grid;place-items:center;background:#09070b;color:#ffbd70;letter-spacing:.18em;font-size:12px;text-transform:uppercase;transition:opacity .5s}
-.loading.hide{opacity:0;pointer-events:none}
-@media(max-width:650px){.top{flex-direction:column}.stats{padding:10px 14px;min-width:150px}.bottom{align-items:flex-start;flex-direction:column}.controls{align-self:flex-end}.note{max-width:290px}}
-</style>
-</head>
+:root{color-scheme:dark}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050914;color:#eef5ff;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,sans-serif}#scene{position:fixed;inset:0}canvas{display:block;width:100%;height:100%}
+.hud{position:fixed;inset:0;z-index:2;padding:clamp(16px,3vw,38px);display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}.top,.bottom{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}.eyebrow{font-size:10px;letter-spacing:.3em;color:#f5bd70;font-weight:800;text-transform:uppercase}h1{font-size:clamp(27px,4.2vw,54px);letter-spacing:-.055em;line-height:1;margin:10px 0 8px}.sub{font-size:11px;letter-spacing:.16em;color:#9fb7d1}.stats{min-width:180px;padding:14px 18px;border:1px solid #5a7893aa;border-radius:14px;background:#071321c9;backdrop-filter:blur(14px);box-shadow:0 8px 40px #0008}.stats small{display:block;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#9bb3c9}#total{font-size:clamp(28px,4vw,42px);font-weight:800;color:#ffd08a;margin:4px 0}.bottom{align-items:end}.note{max-width:460px;color:#a9bfd2;font-size:11px;line-height:1.65;text-shadow:0 2px 8px #000}.controls{display:flex;gap:8px;pointer-events:auto}button{border:1px solid #6b8ca8;background:#081727dc;color:#e9f4ff;border-radius:999px;padding:10px 15px;font-size:11px;cursor:pointer;backdrop-filter:blur(10px)}button:hover{background:#16334b;border-color:#f2bd72}.loading{position:fixed;inset:0;z-index:5;display:grid;place-items:center;background:#050914;color:#f5c47e;font-size:11px;letter-spacing:.22em;text-transform:uppercase;transition:opacity .6s}.loading.hide{opacity:0;pointer-events:none}.error{position:fixed;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);max-width:85%;padding:16px 20px;border:1px solid #a65b54;border-radius:12px;background:#170d18;color:#ffe4df;font-size:13px;text-align:center}
+@media(max-width:650px){.top{flex-direction:column}.stats{padding:9px 13px;min-width:145px}.bottom{flex-direction:column;align-items:flex-start}.controls{align-self:flex-end}.note{max-width:290px}.sub{font-size:9px}}
+</style></head>
 <body>
-<div id="loading" class="loading">Building your contribution city…</div>
-<div id="scene"></div>
-<div class="hud">
-  <div class="top">
-    <div class="brand">
-      <div class="eyebrow">GitHub activity · live 3D view</div>
-      <h1>AMAN JHA<span style="color:#ff4938">.</span></h1>
-      <div class="sub">AI &amp; ML STUDENT&nbsp; / &nbsp;BUILD · LEARN · CREATE</div>
-    </div>
-    <div class="stats"><small>Contributions · last year</small><div id="total">—</div><small id="updated">Loading activity data</small></div>
-  </div>
-  <div class="bottom">
-    <div class="note">Each tower represents one day of GitHub activity. Taller towers mean more contributions. Drag to orbit · scroll to zoom.</div>
-    <div class="controls"><button id="reset">Reset view</button><button id="spin">Auto rotate: on</button></div>
-  </div>
-</div>
-<script type="importmap">
-{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"}}
-</script>
+<div id="loading" class="loading">Raising your floating city…</div><div id="scene"></div>
+<div class="hud"><div class="top"><div><div class="eyebrow">GitHub activity · floating world</div><h1>AMAN JHA<span style="color:#f2b968">.</span></h1><div class="sub">A LIVING ISLAND BUILT FROM CODE</div></div><div class="stats"><small>Contributions · last year</small><div id="total">—</div><small id="updated">Syncing GitHub activity</small></div></div><div class="bottom"><div class="note">Every illuminated tower represents a day of GitHub activity. More contributions create taller towers. Drag to explore the island · scroll to zoom.</div><div class="controls"><button id="reset">Reset view</button><button id="spin">Auto rotate: on</button></div></div></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"}}</script>
 <script type="module">
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
 import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
-
 const host=document.querySelector('#scene');
-const scene=new THREE.Scene();
-scene.background=new THREE.Color(0x09070b);
-scene.fog=new THREE.FogExp2(0x100910,0.018);
-const camera=new THREE.PerspectiveCamera(38,innerWidth/innerHeight,.1,500);
-camera.position.set(42,42,55);
-const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
-renderer.setPixelRatio(Math.min(devicePixelRatio,2));
-renderer.setSize(innerWidth,innerHeight);
-renderer.shadowMap.enabled=true;
-renderer.shadowMap.type=THREE.PCFSoftShadowMap;
-renderer.toneMapping=THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure=1.18;
-host.appendChild(renderer.domElement);
-const composer=new EffectComposer(renderer);
-composer.addPass(new RenderPass(scene,camera));
-composer.addPass(new UnrealBloomPass(new THREE.Vector2(innerWidth,innerHeight),.75,.65,.18));
-const controls=new OrbitControls(camera,renderer.domElement);
-controls.target.set(0,1,0);controls.enableDamping=true;controls.dampingFactor=.055;
-controls.minDistance=25;controls.maxDistance=110;controls.maxPolarAngle=Math.PI*.48;
-scene.add(new THREE.HemisphereLight(0xb7c9ff,0x16070d,1.15));
-const key=new THREE.DirectionalLight(0xffc08a,3.1);key.position.set(-25,45,20);key.castShadow=true;key.shadow.mapSize.set(2048,2048);scene.add(key);
-const redLight=new THREE.PointLight(0xff241e,180,75);redLight.position.set(0,13,-8);scene.add(redLight);
-const goldLight=new THREE.PointLight(0xff9c36,100,65);goldLight.position.set(18,10,12);scene.add(goldLight);
-const floorMat=new THREE.MeshStandardMaterial({color:0x171019,metalness:.78,roughness:.28});
-const floor=new THREE.Mesh(new THREE.PlaneGeometry(150,150),floorMat);floor.rotation.x=-Math.PI/2;floor.position.y=-.35;floor.receiveShadow=true;scene.add(floor);
-const grid=new THREE.GridHelper(100,50,0x5a2028,0x28151d);grid.position.y=-.33;scene.add(grid);
-function box(w,h,d,mat,x,y,z,group=scene){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.position.set(x,y+h/2,z);m.castShadow=true;m.receiveShadow=true;group.add(m);return m}
-function glowLine(points,color=0xff342b){const geo=new THREE.BufferGeometry().setFromPoints(points.map(p=>new THREE.Vector3(...p)));const line=new THREE.Line(geo,new THREE.LineBasicMaterial({color}));scene.add(line)}
-const platformMat=new THREE.MeshStandardMaterial({color:0x21121a,metalness:.82,roughness:.24});
-const platform=new THREE.Mesh(new THREE.CylinderGeometry(25,27,1.1,8),platformMat);platform.position.y=-.1;platform.rotation.y=Math.PI/8;platform.receiveShadow=true;platform.castShadow=true;scene.add(platform);
-const ring=new THREE.Mesh(new THREE.TorusGeometry(24,.12,10,160),new THREE.MeshBasicMaterial({color:0xff3a2d}));ring.rotation.x=Math.PI/2;ring.position.y=.5;scene.add(ring);
-const dataResponse=await fetch('./dist/contributions.json',{cache:'no-store'});
-if(!dataResponse.ok)throw new Error('Contribution data unavailable');
-const activity=await dataResponse.json();
-const days=activity.days||[];
-document.querySelector('#total').textContent=(activity.totalContributions||0).toLocaleString();
-document.querySelector('#updated').textContent='Updated '+new Date(activity.generatedAt).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'});
-const max=Math.max(1,...days.map(d=>d.count));
-const cols=53,rows=7,spacing=.83;
-const base=new THREE.MeshStandardMaterial({color:0x21151b,metalness:.55,roughness:.4});
-for(let i=0;i<days.length;i++){
- const day=days[i],col=Math.floor(i/7),row=i%7;
- const x=(col-(cols-1)/2)*spacing,z=(row-(rows-1)/2)*spacing;
- const count=day.count||0;
- const h=count===0?.12:Math.max(.45,Math.pow(count/max,.62)*10.5);
- const hue=count===0?0.96:count/max>.68?0.005:count/max>.3?.055:.085;
- const color=new THREE.Color().setHSL(hue,count===0?.22:.9,count===0?.13:.48);
- const mat=new THREE.MeshStandardMaterial({color,emissive:color,emissiveIntensity:count===0?.025:.22,metalness:.58,roughness:.3});
- box(.58,h,.58,mat,x,-.2,z);
- if(count>0){
-  const cap=new THREE.Mesh(new THREE.BoxGeometry(.64,.07,.64),new THREE.MeshStandardMaterial({color:0xffb45c,emissive:0xff4a24,emissiveIntensity:.45,metalness:.7,roughness:.22}));
-  cap.position.set(x,h-.13,z);scene.add(cap);
- }
-}
-for(let i=0;i<26;i++){
- const angle=i/26*Math.PI*2,r=30+(i%3)*2,x=Math.cos(angle)*r,z=Math.sin(angle)*r;
- const h=5+(i*7%13),w=1.25+(i%3)*.35;
- const mat=new THREE.MeshStandardMaterial({color:0x101018,metalness:.8,roughness:.25,emissive:i%2?0x26070b:0x241206,emissiveIntensity:.45});
- box(w,h,w,mat,x,-.3,z);
- for(let y=1;y<h;y+=1.25){const strip=new THREE.Mesh(new THREE.BoxGeometry(w+.025,.045,w+.025),new THREE.MeshBasicMaterial({color:i%2?0xff3a31:0xffa23a}));strip.position.set(x,y,z);scene.add(strip)}
-}
-const moon=new THREE.Mesh(new THREE.SphereGeometry(7,48,48),new THREE.MeshBasicMaterial({color:0x7d171d}));moon.position.set(0,20,-32);scene.add(moon);
-const halo=new THREE.Mesh(new THREE.TorusGeometry(8.2,.16,12,120),new THREE.MeshBasicMaterial({color:0xff493b}));halo.position.copy(moon.position);scene.add(halo);
-const starGeo=new THREE.BufferGeometry(),starPos=[];
-for(let i=0;i<700;i++){starPos.push((Math.random()-.5)*130,Math.random()*65+5,(Math.random()-.5)*130)}
-starGeo.setAttribute('position',new THREE.Float32BufferAttribute(starPos,3));scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xffb4a0,size:.12,transparent:true,opacity:.7})));
-let spinning=true;
-document.querySelector('#spin').onclick=()=>{spinning=!spinning;document.querySelector('#spin').textContent='Auto rotate: '+(spinning?'on':'off')};
-document.querySelector('#reset').onclick=()=>{camera.position.set(42,42,55);controls.target.set(0,1,0);controls.update()};
-const loading=document.querySelector('#loading');loading.classList.add('hide');setTimeout(()=>loading.remove(),600);
-function animate(){requestAnimationFrame(animate);if(spinning)scene.rotation.y+=.00055;controls.update();composer.render()}
-animate();
+try{
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x050914);scene.fog=new THREE.FogExp2(0x081426,.009);
+const camera=new THREE.PerspectiveCamera(39,innerWidth/innerHeight,.1,500);camera.position.set(34,31,42);
+const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.22;host.appendChild(renderer.domElement);
+const composer=new EffectComposer(renderer);composer.addPass(new RenderPass(scene,camera));composer.addPass(new UnrealBloomPass(new THREE.Vector2(innerWidth,innerHeight),.58,.62,.2));
+const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,2,0);controls.enableDamping=true;controls.dampingFactor=.055;controls.minDistance=24;controls.maxDistance=100;controls.maxPolarAngle=Math.PI*.48;
+scene.add(new THREE.HemisphereLight(0xbad9ff,0x172033,1.5));
+const sun=new THREE.DirectionalLight(0xffd5a0,3.2);sun.position.set(-25,45,25);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.camera.left=-45;sun.shadow.camera.right=45;sun.shadow.camera.top=45;sun.shadow.camera.bottom=-45;scene.add(sun);
+const cool=new THREE.PointLight(0x3c9dff,220,85);cool.position.set(-18,15,-12);scene.add(cool);const warm=new THREE.PointLight(0xffa94e,180,70);warm.position.set(20,13,15);scene.add(warm);
+const world=new THREE.Group();scene.add(world);
+const mat=(color,metalness=.3,roughness=.5,emissive=0,ei=0)=>new THREE.MeshStandardMaterial({color,metalness,roughness,emissive,emissiveIntensity:ei});
+function add(mesh,parent=world){mesh.castShadow=true;mesh.receiveShadow=true;parent.add(mesh);return mesh}
+function block(w,h,d,material,x,y,z,parent=world){const m=add(new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material),parent);m.position.set(x,y+h/2,z);return m}
+function tube(points,r,color,parent=world){const curve=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)));const m=new THREE.Mesh(new THREE.TubeGeometry(curve,100,r,8,false),new THREE.MeshStandardMaterial({color,metalness:.65,roughness:.25,emissive:color,emissiveIntensity:.28}));parent.add(m);return m}
+const ocean=new THREE.Mesh(new THREE.SphereGeometry(100,48,32),new THREE.MeshBasicMaterial({color:0x071426,side:THREE.BackSide}));scene.add(ocean);
+// Floating island: layered stone underside and broad landscaped top
+const rockMat=mat(0x182536,.5,.85),rockDark=mat(0x0b1725,.35,.9),deckMat=mat(0x172a39,.72,.3);
+const rock=new THREE.Mesh(new THREE.CylinderGeometry(16.5,10.5,9,12,4,false),rockMat);rock.position.y=-2.7;rock.rotation.y=.12;add(rock);
+const lower=new THREE.Mesh(new THREE.CylinderGeometry(11,6.2,5.5,11,3,false),rockDark);lower.position.y=-8.7;lower.rotation.y=.18;add(lower);
+const deck=new THREE.Mesh(new THREE.CylinderGeometry(22,20.5,1.4,12,1,false),deckMat);deck.position.y=1.15;deck.rotation.y=Math.PI/12;add(deck);
+const rim=new THREE.Mesh(new THREE.TorusGeometry(21.2,.22,12,160),new THREE.MeshStandardMaterial({color:0x4a9ac0,metalness:.8,roughness:.2,emissive:0x174d75,emissiveIntensity:.7}));rim.rotation.x=Math.PI/2;rim.position.y=1.9;world.add(rim);
+const innerRim=new THREE.Mesh(new THREE.TorusGeometry(18.6,.055,8,160),new THREE.MeshBasicMaterial({color:0xf5bd70}));innerRim.rotation.x=Math.PI/2;innerRim.position.y=1.93;world.add(innerRim);
+// Cliff strata
+for(let i=0;i<5;i++){const a=i*1.25;const shard=new THREE.Mesh(new THREE.ConeGeometry(3.5+i*.5,5+i*.5,5),i%2?rockMat:rockDark);shard.position.set(Math.cos(a)*12,-6.3-i*.55,Math.sin(a)*12);shard.rotation.z=(i%2?.3:-.25);add(shard)}
+// Floating rock fragments
+for(let i=0;i<22;i++){const a=i*2.399,r=25+(i%4)*2;const s=.45+(i%4)*.3;const m=new THREE.Mesh(new THREE.DodecahedronGeometry(s,0),i%2?rockMat:rockDark);m.position.set(Math.cos(a)*r,-4-(i%5)*2,Math.sin(a)*r);m.rotation.set(a,a*.7,0);add(m)}
+// Bridges radiating from island
+for(let i=0;i<4;i++){const a=i*Math.PI/2+.35;const x=Math.cos(a),z=Math.sin(a);const bridge=new THREE.Mesh(new THREE.BoxGeometry(13,.34,2.15),mat(0x233d50,.8,.28));bridge.position.set(x*26,1.5,z*26);bridge.rotation.y=-a;add(bridge);tube([[x*20,1.9,z*20],[x*25,2.5,z*25],[x*31,2.1,z*31]],.075,0x54c9f5);for(let j=0;j<7;j++){const p=new THREE.Mesh(new THREE.BoxGeometry(.18,.8,.18),mat(0x456b80,.75,.25));p.position.set(x*(21+j*1.55),1.85,z*(21+j*1.55));add(p)}}
+// Waterfalls as luminous flowing ribbons falling off the cliffs
+for(let i=0;i<7;i++){const a=i*2*Math.PI/7,r=17.5,x=Math.cos(a)*r,z=Math.sin(a)*r;const pts=[];for(let j=0;j<=18;j++){const t=j/18;pts.push([x*(1+.06*Math.sin(t*8+i)),1.1-t*10,z*(1+.06*Math.cos(t*7+i))])}tube(pts,.045,i%2?0x45c9ef:0x2e8fe0);const glow=new THREE.PointLight(0x32aaff,18,12);glow.position.set(x,-3,z);world.add(glow)}
+// Parkland, trees and pathways
+const pathMat=mat(0x536a78,.65,.5);const path=new THREE.Mesh(new THREE.RingGeometry(15.8,16.2,96),pathMat);path.rotation.x=-Math.PI/2;path.position.y=1.94;world.add(path);
+for(let i=0;i<34;i++){const a=i*2.399,r=17.1+(i%3)*.8,x=Math.cos(a)*r,z=Math.sin(a)*r;const trunk=new THREE.Mesh(new THREE.CylinderGeometry(.09,.14,.85,6),mat(0x795c42));trunk.position.set(x,2.25,z);add(trunk);const crown=new THREE.Mesh(new THREE.SphereGeometry(.48+(i%3)*.12,8,7),mat(i%2?0x1b745e:0x236b61,.15,.8));crown.position.set(x,2.9,z);add(crown)}
+// Contribution district, 53 x 7 daily towers in the island's central plaza
+const response=await fetch('./dist/contributions.json',{cache:'no-store'});if(!response.ok)throw new Error('Contribution data could not be loaded');const activity=await response.json();const days=activity.days||[];document.querySelector('#total').textContent=(activity.totalContributions||0).toLocaleString();document.querySelector('#updated').textContent='Updated '+new Date(activity.generatedAt).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'});
+const max=Math.max(1,...days.map(d=>d.count));const spacing=.48,cols=53,rows=7;
+for(let i=0;i<days.length;i++){const day=days[i],col=Math.floor(i/7),row=i%7,x=(col-(cols-1)/2)*spacing,z=(row-(rows-1)/2)*spacing+1.1,count=day.count||0;const h=count===0?.1:.35+Math.pow(count/max,.58)*7.2;const c=count===0?0x30404d:count/max>.68?0xffc36e:count/max>.3?0x58d2f0:0x328fc2;const material=mat(c,.72,.26,count===0?0: c,count===0?0:.2);block(.31,h,.31,material,x,2,z);if(count>0){const cap=new THREE.Mesh(new THREE.BoxGeometry(.34,.055,.34),new THREE.MeshBasicMaterial({color:0xffd99a}));cap.position.set(x,2+h,z);world.add(cap)}}
+// Skyline around the data plaza: glass towers, vertical light strips and rooftop beacons
+for(let i=0;i<30;i++){const a=i/30*Math.PI*2,r=11.2+(i%3)*1.1,x=Math.cos(a)*r,z=Math.sin(a)*r;const h=3.5+(i*17%11),w=.72+(i%3)*.25;const glass=mat(i%3===0?0x24445b:0x182e46,.88,.16,i%2?0x092d48:0x2b190d,.35);block(w,h,w,glass,x,2,z);for(let y=2.7;y<h+1.8;y+=.7){const strip=new THREE.Mesh(new THREE.BoxGeometry(w+.035,.035,w+.035),new THREE.MeshBasicMaterial({color:i%3===0?0x75d9ff:0xffc77c}));strip.position.set(x,y,z);world.add(strip)}const beacon=new THREE.Mesh(new THREE.SphereGeometry(.12,8,8),new THREE.MeshBasicMaterial({color:0xffd28a}));beacon.position.set(x,2+h+.08,z);world.add(beacon)}
+// Landmark tower at the centre
+const core=block(1.8,12,1.8,mat(0x284e68,.9,.14,0x14537a,.6),0,2,-3);const crown=new THREE.Mesh(new THREE.OctahedronGeometry(1.25,0),new THREE.MeshStandardMaterial({color:0xffcb80,metalness:.7,roughness:.18,emissive:0xff8b37,emissiveIntensity:1}));crown.position.set(0,15,-3);world.add(crown);
+// A luminous orbital transit loop and tiny moving shuttle
+tube([[-18,2.15,-5],[-15,2.15,-14],[0,2.15,-17],[15,2.15,-14],[18,2.15,-5],[15,2.15,9],[0,2.15,13],[-15,2.15,9],[-18,2.15,-5]],.09,0x4dcaf3);
+const shuttle=new THREE.Mesh(new THREE.BoxGeometry(1.25,.35,.55),new THREE.MeshStandardMaterial({color:0xf7d5a1,metalness:.8,roughness:.18,emissive:0xff8a36,emissiveIntensity:.65}));world.add(shuttle);
+// Distant stars
+const starPositions=[];for(let i=0;i<1400;i++)starPositions.push((Math.random()-.5)*220,Math.random()*115-8,(Math.random()-.5)*220);const starGeo=new THREE.BufferGeometry();starGeo.setAttribute('position',new THREE.Float32BufferAttribute(starPositions,3));scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xb9dfff,size:.12,transparent:true,opacity:.8})));
+let spinning=true;document.querySelector('#spin').onclick=()=>{spinning=!spinning;document.querySelector('#spin').textContent='Auto rotate: '+(spinning?'on':'off')};document.querySelector('#reset').onclick=()=>{camera.position.set(34,31,42);controls.target.set(0,2,0);controls.update()};
+const loading=document.querySelector('#loading');loading.classList.add('hide');setTimeout(()=>loading.remove(),650);
+const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);const t=clock.getElapsedTime();if(spinning)world.rotation.y+=.00042;shuttle.position.set(Math.cos(t*.24)*16,2.55,Math.sin(t*.24)*14);shuttle.rotation.y=-t*.24;controls.update();composer.render()}animate();
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer.setSize(innerWidth,innerHeight)});
-</script>
-</body></html>
+}catch(error){console.error(error);const loading=document.querySelector('#loading');loading.classList.add('hide');const msg=document.createElement('div');msg.className='error';msg.textContent='The island could not load. Please refresh in a moment.';document.body.appendChild(msg)}
+</script></body></html>
