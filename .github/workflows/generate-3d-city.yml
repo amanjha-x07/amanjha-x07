@@ -12,7 +12,7 @@ on:
       - ".github/workflows/generate-3d-city.yml"
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -41,14 +41,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/generate-city.mjs
 
-      - name: Save contribution data
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dist/contributions.json
-          git diff --cached --quiet || git commit -m "Update 3D city contribution data"
-          git push
-
       - name: Prepare website
         run: |
           mkdir -p site/dist
@@ -58,8 +50,6 @@ jobs:
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
