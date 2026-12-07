@@ -1,16 +1,31 @@
-name: Generate 3D Contribution City
+name: Build and Deploy 3D Contribution City
 
 on:
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "3d-city/**"
+      - "scripts/generate-city.mjs"
+      - ".github/workflows/generate-3d-city.yml"
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
 
 jobs:
-  generate-city:
+  build-and-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout repository
@@ -21,15 +36,34 @@ jobs:
         with:
           node-version: 22
 
-      - name: Generate 3D City
+      - name: Generate contribution data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/generate-city.mjs
 
-      - name: Save generated city
+      - name: Save contribution data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dist/contribution-city-3d.svg
-          git diff --cached --quiet || git commit -m "Update 3D contribution city"
+          git add dist/contributions.json
+          git diff --cached --quiet || git commit -m "Update 3D city contribution data"
           git push
+
+      - name: Prepare website
+        run: |
+          mkdir -p site/dist
+          cp 3d-city/index.html site/index.html
+          cp dist/contributions.json site/dist/contributions.json
+          touch site/.nojekyll
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
