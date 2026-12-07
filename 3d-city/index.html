@@ -89,7 +89,7 @@ function glowLine(points,color=0xff342b){const geo=new THREE.BufferGeometry().se
 const platformMat=new THREE.MeshStandardMaterial({color:0x21121a,metalness:.82,roughness:.24});
 const platform=new THREE.Mesh(new THREE.CylinderGeometry(25,27,1.1,8),platformMat);platform.position.y=-.1;platform.rotation.y=Math.PI/8;platform.receiveShadow=true;platform.castShadow=true;scene.add(platform);
 const ring=new THREE.Mesh(new THREE.TorusGeometry(24,.12,10,160),new THREE.MeshBasicMaterial({color:0xff3a2d}));ring.rotation.x=Math.PI/2;ring.position.y=.5;scene.add(ring);
-const dataResponse=await fetch('../dist/contributions.json',{cache:'no-store'});
+const dataResponse=await fetch('./dist/contributions.json',{cache:'no-store'});
 if(!dataResponse.ok)throw new Error('Contribution data unavailable');
 const activity=await dataResponse.json();
 const days=activity.days||[];
@@ -106,7 +106,7 @@ for(let i=0;i<days.length;i++){
  const hue=count===0?0.96:count/max>.68?0.005:count/max>.3?.055:.085;
  const color=new THREE.Color().setHSL(hue,count===0?.22:.9,count===0?.13:.48);
  const mat=new THREE.MeshStandardMaterial({color,emissive:color,emissiveIntensity:count===0?.025:.22,metalness:.58,roughness:.3});
- box(.58,h,.58,mat,x,h/2-.2,z);
+ box(.58,h,.58,mat,x,-.2,z);
  if(count>0){
   const cap=new THREE.Mesh(new THREE.BoxGeometry(.64,.07,.64),new THREE.MeshStandardMaterial({color:0xffb45c,emissive:0xff4a24,emissiveIntensity:.45,metalness:.7,roughness:.22}));
   cap.position.set(x,h-.13,z);scene.add(cap);
@@ -116,7 +116,7 @@ for(let i=0;i<26;i++){
  const angle=i/26*Math.PI*2,r=30+(i%3)*2,x=Math.cos(angle)*r,z=Math.sin(angle)*r;
  const h=5+(i*7%13),w=1.25+(i%3)*.35;
  const mat=new THREE.MeshStandardMaterial({color:0x101018,metalness:.8,roughness:.25,emissive:i%2?0x26070b:0x241206,emissiveIntensity:.45});
- box(w,h,w,mat,x,h/2-.3,z);
+ box(w,h,w,mat,x,-.3,z);
  for(let y=1;y<h;y+=1.25){const strip=new THREE.Mesh(new THREE.BoxGeometry(w+.025,.045,w+.025),new THREE.MeshBasicMaterial({color:i%2?0xff3a31:0xffa23a}));strip.position.set(x,y,z);scene.add(strip)}
 }
 const moon=new THREE.Mesh(new THREE.SphereGeometry(7,48,48),new THREE.MeshBasicMaterial({color:0x7d171d}));moon.position.set(0,20,-32);scene.add(moon);
