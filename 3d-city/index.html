@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09070b">
+<title>Aman Jha — 3D Contribution City</title>
+<style>
+:root{color-scheme:dark;--bg:#09070b;--red:#ff3b32;--gold:#ffad42;--muted:#a99da4}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#251016 0%,#100a10 45%,#070609 100%);font-family:Inter,system-ui,Segoe UI,sans-serif;color:#fff}
+#scene{position:fixed;inset:0}
+canvas{display:block;width:100%;height:100%}
+.hud{position:fixed;z-index:2;pointer-events:none;inset:0;padding:clamp(18px,3vw,42px);display:flex;flex-direction:column;justify-content:space-between}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.brand{max-width:580px}
+.eyebrow{font-size:11px;letter-spacing:.28em;color:var(--gold);font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(27px,4vw,54px);line-height:1.02;margin:10px 0 8px;letter-spacing:-.04em}
+.sub{color:#c9bbc2;font-size:clamp(12px,1.4vw,15px);letter-spacing:.04em}
+.stats{border:1px solid #71302d;background:#100b10cc;backdrop-filter:blur(12px);padding:15px 19px;border-radius:13px;box-shadow:0 0 32px #ff301b22;min-width:190px}
+.stats small{display:block;color:var(--muted);letter-spacing:.15em;font-size:10px;text-transform:uppercase}
+#total{font-size:clamp(28px,4vw,42px);font-weight:800;color:#ffb04a;margin-top:4px}
+.bottom{display:flex;align-items:end;justify-content:space-between;gap:20px}
+.note{color:#c8b9c1;font-size:12px;line-height:1.6;max-width:460px;text-shadow:0 2px 8px #000}
+.controls{display:flex;gap:8px;pointer-events:auto}
+button{background:#160d13dd;border:1px solid #7e302e;color:#f6d9d4;border-radius:999px;padding:10px 15px;font-size:12px;cursor:pointer}
+button:hover{background:#39151a;border-color:#ff5540}
+.loading{position:fixed;z-index:4;inset:0;display:grid;place-items:center;background:#09070b;color:#ffbd70;letter-spacing:.18em;font-size:12px;text-transform:uppercase;transition:opacity .5s}
+.loading.hide{opacity:0;pointer-events:none}
+@media(max-width:650px){.top{flex-direction:column}.stats{padding:10px 14px;min-width:150px}.bottom{align-items:flex-start;flex-direction:column}.controls{align-self:flex-end}.note{max-width:290px}}
+</style>
+</head>
+<body>
+<div id="loading" class="loading">Building your contribution city…</div>
+<div id="scene"></div>
+<div class="hud">
+  <div class="top">
+    <div class="brand">
+      <div class="eyebrow">GitHub activity · live 3D view</div>
+      <h1>AMAN JHA<span style="color:#ff4938">.</span></h1>
+      <div class="sub">AI &amp; ML STUDENT&nbsp; / &nbsp;BUILD · LEARN · CREATE</div>
+    </div>
+    <div class="stats"><small>Contributions · last year</small><div id="total">—</div><small id="updated">Loading activity data</small></div>
+  </div>
+  <div class="bottom">
+    <div class="note">Each tower represents one day of GitHub activity. Taller towers mean more contributions. Drag to orbit · scroll to zoom.</div>
+    <div class="controls"><button id="reset">Reset view</button><button id="spin">Auto rotate: on</button></div>
+  </div>
+</div>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+
+const host=document.querySelector('#scene');
+const scene=new THREE.Scene();
+scene.background=new THREE.Color(0x09070b);
+scene.fog=new THREE.FogExp2(0x100910,0.018);
+const camera=new THREE.PerspectiveCamera(38,innerWidth/innerHeight,.1,500);
+camera.position.set(42,42,55);
+const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setSize(innerWidth,innerHeight);
+renderer.shadowMap.enabled=true;
+renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure=1.18;
+host.appendChild(renderer.domElement);
+const composer=new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene,camera));
+composer.addPass(new UnrealBloomPass(new THREE.Vector2(innerWidth,innerHeight),.75,.65,.18));
+const controls=new OrbitControls(camera,renderer.domElement);
+controls.target.set(0,1,0);controls.enableDamping=true;controls.dampingFactor=.055;
+controls.minDistance=25;controls.maxDistance=110;controls.maxPolarAngle=Math.PI*.48;
+scene.add(new THREE.HemisphereLight(0xb7c9ff,0x16070d,1.15));
+const key=new THREE.DirectionalLight(0xffc08a,3.1);key.position.set(-25,45,20);key.castShadow=true;key.shadow.mapSize.set(2048,2048);scene.add(key);
+const redLight=new THREE.PointLight(0xff241e,180,75);redLight.position.set(0,13,-8);scene.add(redLight);
+const goldLight=new THREE.PointLight(0xff9c36,100,65);goldLight.position.set(18,10,12);scene.add(goldLight);
+const floorMat=new THREE.MeshStandardMaterial({color:0x171019,metalness:.78,roughness:.28});
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(150,150),floorMat);floor.rotation.x=-Math.PI/2;floor.position.y=-.35;floor.receiveShadow=true;scene.add(floor);
+const grid=new THREE.GridHelper(100,50,0x5a2028,0x28151d);grid.position.y=-.33;scene.add(grid);
+function box(w,h,d,mat,x,y,z,group=scene){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.position.set(x,y+h/2,z);m.castShadow=true;m.receiveShadow=true;group.add(m);return m}
+function glowLine(points,color=0xff342b){const geo=new THREE.BufferGeometry().setFromPoints(points.map(p=>new THREE.Vector3(...p)));const line=new THREE.Line(geo,new THREE.LineBasicMaterial({color}));scene.add(line)}
+const platformMat=new THREE.MeshStandardMaterial({color:0x21121a,metalness:.82,roughness:.24});
+const platform=new THREE.Mesh(new THREE.CylinderGeometry(25,27,1.1,8),platformMat);platform.position.y=-.1;platform.rotation.y=Math.PI/8;platform.receiveShadow=true;platform.castShadow=true;scene.add(platform);
+const ring=new THREE.Mesh(new THREE.TorusGeometry(24,.12,10,160),new THREE.MeshBasicMaterial({color:0xff3a2d}));ring.rotation.x=Math.PI/2;ring.position.y=.5;scene.add(ring);
+const dataResponse=await fetch('../dist/contributions.json',{cache:'no-store'});
+if(!dataResponse.ok)throw new Error('Contribution data unavailable');
+const activity=await dataResponse.json();
+const days=activity.days||[];
+document.querySelector('#total').textContent=(activity.totalContributions||0).toLocaleString();
+document.querySelector('#updated').textContent='Updated '+new Date(activity.generatedAt).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'});
+const max=Math.max(1,...days.map(d=>d.count));
+const cols=53,rows=7,spacing=.83;
+const base=new THREE.MeshStandardMaterial({color:0x21151b,metalness:.55,roughness:.4});
+for(let i=0;i<days.length;i++){
+ const day=days[i],col=Math.floor(i/7),row=i%7;
+ const x=(col-(cols-1)/2)*spacing,z=(row-(rows-1)/2)*spacing;
+ const count=day.count||0;
+ const h=count===0?.12:Math.max(.45,Math.pow(count/max,.62)*10.5);
+ const hue=count===0?0.96:count/max>.68?0.005:count/max>.3?.055:.085;
+ const color=new THREE.Color().setHSL(hue,count===0?.22:.9,count===0?.13:.48);
+ const mat=new THREE.MeshStandardMaterial({color,emissive:color,emissiveIntensity:count===0?.025:.22,metalness:.58,roughness:.3});
+ box(.58,h,.58,mat,x,h/2-.2,z);
+ if(count>0){
+  const cap=new THREE.Mesh(new THREE.BoxGeometry(.64,.07,.64),new THREE.MeshStandardMaterial({color:0xffb45c,emissive:0xff4a24,emissiveIntensity:.45,metalness:.7,roughness:.22}));
+  cap.position.set(x,h-.13,z);scene.add(cap);
+ }
+}
+for(let i=0;i<26;i++){
+ const angle=i/26*Math.PI*2,r=30+(i%3)*2,x=Math.cos(angle)*r,z=Math.sin(angle)*r;
+ const h=5+(i*7%13),w=1.25+(i%3)*.35;
+ const mat=new THREE.MeshStandardMaterial({color:0x101018,metalness:.8,roughness:.25,emissive:i%2?0x26070b:0x241206,emissiveIntensity:.45});
+ box(w,h,w,mat,x,h/2-.3,z);
+ for(let y=1;y<h;y+=1.25){const strip=new THREE.Mesh(new THREE.BoxGeometry(w+.025,.045,w+.025),new THREE.MeshBasicMaterial({color:i%2?0xff3a31:0xffa23a}));strip.position.set(x,y,z);scene.add(strip)}
+}
+const moon=new THREE.Mesh(new THREE.SphereGeometry(7,48,48),new THREE.MeshBasicMaterial({color:0x7d171d}));moon.position.set(0,20,-32);scene.add(moon);
+const halo=new THREE.Mesh(new THREE.TorusGeometry(8.2,.16,12,120),new THREE.MeshBasicMaterial({color:0xff493b}));halo.position.copy(moon.position);scene.add(halo);
+const starGeo=new THREE.BufferGeometry(),starPos=[];
+for(let i=0;i<700;i++){starPos.push((Math.random()-.5)*130,Math.random()*65+5,(Math.random()-.5)*130)}
+starGeo.setAttribute('position',new THREE.Float32BufferAttribute(starPos,3));scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xffb4a0,size:.12,transparent:true,opacity:.7})));
+let spinning=true;
+document.querySelector('#spin').onclick=()=>{spinning=!spinning;document.querySelector('#spin').textContent='Auto rotate: '+(spinning?'on':'off')};
+document.querySelector('#reset').onclick=()=>{camera.position.set(42,42,55);controls.target.set(0,1,0);controls.update()};
+const loading=document.querySelector('#loading');loading.classList.add('hide');setTimeout(()=>loading.remove(),600);
+function animate(){requestAnimationFrame(animate);if(spinning)scene.rotation.y+=.00055;controls.update();composer.render()}
+animate();
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);composer.setSize(innerWidth,innerHeight)});
+</script>
+</body></html>
