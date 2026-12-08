@@ -512,7 +512,13 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 ## 🌆 MY GITHUB CONTRIBUTION CITY
 
-<img src="https://raw.githubusercontent.com/amanjha-x07/amanjha-x07/main/dist/gitworld.svg" width="100%" alt="Aman's GitHub Contribution City"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amanjha-x07/amanjha-x07/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amanjha-x07/amanjha-x07/output/pacman-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/amanjha-x07/amanjha-x07/output/pacman-contribution-graph.svg" width="100%" alt="Aman's Pac-Man GitHub contribution graph"/>
+</picture>
+
+<sub>Generated with <a href="https://github.com/abozanona/pacman-contribution-graph">Pac-Man Contribution Graph</a></sub>
 
 <br/>
 
