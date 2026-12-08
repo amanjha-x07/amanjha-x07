@@ -506,24 +506,18 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 <!-- ====== END LET'S CONNECT ====== -->
 
-<!-- ====== GITHUB CONTRIBUTION CITY ====== -->
+<!-- ====== PAC-MAN COMMITS ====== -->
 
 <div align="center">
 
-## 🌆 MY GITHUB CONTRIBUTION CITY
+## 👾 COMMIT PAC-MAN - PAC-MAN COMMITS
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amanjha-x07/amanjha-x07/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amanjha-x07/amanjha-x07/output/pacman-contribution-graph.svg">
-  <img src="https://raw.githubusercontent.com/amanjha-x07/amanjha-x07/output/pacman-contribution-graph.svg" width="100%" alt="Aman's Pac-Man GitHub contribution graph"/>
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/amanjha-x07/amanjha-x07/output/pacman-contribution-graph.svg">
 </picture>
-
-<sub>Generated with <a href="https://github.com/abozanona/pacman-contribution-graph">Pac-Man Contribution Graph</a></sub>
-
-<br/>
-
-<code>BUILD • COMMIT • CREATE • REPEAT</code>
 
 </div>
 
-<!-- ====== END GITHUB CONTRIBUTION CITY ====== -->
+<!-- ====== END PAC-MAN COMMITS ====== -->
