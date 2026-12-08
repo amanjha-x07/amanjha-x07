@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Generate Pac-Man contribution graph
-        uses: abozanona/pacman-contribution-graph@v3
+        uses: abozanona/pacman-contribution-graph@v5.0.0
         with:
           github_user_name: ${{ github.repository_owner }}
       - name: Publish graph to output branch
