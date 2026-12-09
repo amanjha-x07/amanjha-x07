@@ -1,3 +1,5 @@
+<div id="top"></div>
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2500&pause=900&color=AE2448&center=true&vCenter=true&width=900&lines=AMAN+KUMAR+JHA;Artificial+Intelligence+%26+Machine+Learning;Turning+Ideas+Into+Reality;Curious+Mind.+Creative+Builder.;Learning+Python+%26+Java;Building+Projects;Code+With+Purpose.+Build+With+Passion.;Think.+Create.+Innovate.;The+Journey+Never+Stops.;%EA%AB%9D." alt="Animated Introduction"/>
@@ -508,6 +510,8 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 <!-- ====== PAC-MAN COMMITS ====== -->
 
+---
+
 <div align="center">
 
 ## 👾 COMMIT PAC-MAN - PAC-MAN COMMITS
@@ -521,7 +525,6 @@ I believe every challenge is an opportunity to learn something new and every sma
 </div>
 
 <br><br>
-
 <a href="#top">
   <img src="https://img.shields.io/badge/Back_To_Top-1a1a2e?style=for-the-badge&logo=rocket&logoColor=white&color=0055DA" />
 </a>
