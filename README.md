@@ -389,7 +389,7 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 </div>
 
-
+<!-- END TECH STACK -->
 
 <!-- ====== PROJECTS ====== -->
 
