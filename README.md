@@ -402,9 +402,10 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 | Project | Stack | Links |
 |---------|-------|-------|
+| 🌍 **WorldBrief** | Next.js 15, React 19, TypeScript, Tailwind CSS, Supabase | [🌐 Live](https://global-news-ai-tau.vercel.app/) · [📁 Repository](https://github.com/amanjha-x07/global-news-ai) |
 | 🤖 **StudyMate AI** | React, TypeScript, Gemini AI, Firebase, Node.js | [📁 Repository](https://github.com/amanjha-x07/studymate-ai-project) · [🌐 Live](https://studymate-ai-7tkj.onrender.com) |
 | 🐍 **Python Learning** | Python, Functions, Data Structures | [📁 Repository](https://github.com/amanjha-x07/python-learning) |
-| 💻 **Personal Portfolio** | Web Development | [📁 Repository](https://github.com/amanjha-x07/aman-portfolio) · [🌐 Live](https://amanjha-x07.github.io/aman-portfolio/) |
+| 💻 **Personal Portfolio** | HTML, CSS, JavaScript | [📁 Repository](https://github.com/amanjha-x07/aman-portfolio) · [🌐 Live](https://amanjha-x07.github.io/aman-portfolio/) |
 
 <br/>
 
@@ -417,9 +418,10 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 | Project | Description | Repository |
 |---------|-------------|------------|
-| 🤖 StudyMate AI | Multilingual AI learning assistant | [View](https://github.com/amanjha-x07/studymate-ai-project) |
-| 🐍 Python Learning | Python practice programs and mini projects | [View](https://github.com/amanjha-x07/python-learning) |
-| 💻 Personal Portfolio | My personal developer portfolio | [View](https://github.com/amanjha-x07/aman-portfolio) |
+| 🌍 WorldBrief | Personalised news and learning platform with country, language and interest-aware discovery | [View](https://github.com/amanjha-x07/global-news-ai) |
+| 🤖 StudyMate AI | AI-powered learning companion with multilingual study assistance | [View](https://github.com/amanjha-x07/studymate-ai-project) |
+| 🐍 Python Learning | Python practice programs and command-line mini projects | [View](https://github.com/amanjha-x07/python-learning) |
+| 💻 Personal Portfolio | Personal website showcasing my profile, projects and contact links | [View](https://github.com/amanjha-x07/aman-portfolio) |
 
 </details>
 
