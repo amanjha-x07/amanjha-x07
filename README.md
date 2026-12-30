@@ -241,7 +241,7 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 # ⚡ ENGINEERING STACK
 
-<sub><b>Languages, tools and concepts I'm learning and exploring.</b></sub>
+<sub><b>Technologies and tools I use across my projects and continue to explore.</b></sub>
 
 <br/>
 <br/>
@@ -251,43 +251,43 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 <td align="center" width="33%">
 
-### 🧠 PROGRAMMING
+### 🧠 CORE
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,java&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,ts&theme=dark" />
 
 <br/><br/>
 
-<code>Python</code> <code>Java</code>
+<code>Java</code> <code>Python</code> <code>TypeScript</code>
 
 </td>
 
 <td align="center" width="33%">
 
-### 🤖 AI & ML
+### ⚡ FRONTEND
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
 
 <br/><br/>
 
-<code>Artificial Intelligence</code><br/>
-<code>Machine Learning</code>
+<code>React</code> <code>Next.js</code> <code>Tailwind CSS</code>
 
 </td>
 
 <td align="center" width="33%">
 
-### 🧩 COMPUTER SCIENCE
+### 🧩 BACKEND & AUTH
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,firebase&theme=dark" />
 
 <br/><br/>
 
-<code>DSA</code><br/>
-<code>OOP</code><br/>
-<code>Operating Systems</code><br/>
-<code>Computer Organization</code>
+<code>Node.js</code> <code>Supabase Auth</code> <code>Firebase</code>
 
 </td>
 
@@ -297,40 +297,45 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 <td align="center">
 
-### 🛠️ DEVELOPMENT TOOLS
+### 🗄️ DATA & APIs
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" />
 
 <br/><br/>
 
-<code>VS Code</code> <code>Git</code> <code>GitHub</code>
+<code>PostgreSQL</code><br/>
+<code>REST APIs</code><br/>
+<code>GDELT</code><br/>
+<code>Google News RSS</code>
 
 </td>
 
 <td align="center">
 
-### 🚀 PROJECTS
+### 🤖 AI & ML
 
 <br/><br/>
 
-<code>StudyMate AI</code><br/>
-<code>Python Projects</code><br/>
-<code>Learning Projects</code>
+<code>Google Gemini API</code><br/>
+<code>Artificial Intelligence</code><br/>
+<code>Machine Learning Concepts</code>
 
 </td>
 
 <td align="center">
 
-### 📚 LEARNING
+### 🛠️ TOOLS & DEPLOYMENT
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,vercel&theme=dark" />
 
 <br/><br/>
 
-<code>Problem Solving</code><br/>
-<code>Programming Logic</code><br/>
-<code>AI Concepts</code><br/>
-<code>Continuous Learning</code>
+<code>VS Code</code> <code>Git</code> <code>GitHub</code><br/>
+<code>Vercel</code> <code>Render</code>
 
 </td>
 
@@ -345,27 +350,25 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 <br/>
 
-`LEARN`
+`Frontend`
   →
-`PLAN`
+`APIs & Backend`
   →
-`CODE`
+`Database & Authentication`
   →
-`BUILD`
-  →
-`IMPROVE`
+`Deployment`
 
 <br/>
 <br/>
 
 <sub>
-<strong>Programming</strong>
+<strong>React / Next.js</strong>
 &nbsp; • &nbsp;
-<strong>Problem Solving</strong>
+<strong>Node.js / REST APIs</strong>
 &nbsp; • &nbsp;
-<strong>Artificial Intelligence</strong>
+<strong>Supabase / PostgreSQL / Firebase</strong>
 &nbsp; • &nbsp;
-<strong>Project Development</strong>
+<strong>Vercel / Render</strong>
 </sub>
 
 <br/>
@@ -377,7 +380,7 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 <br/>
 
-`Programming Skills` &nbsp; `AI Projects` &nbsp; `Core CS Knowledge`
+`WorldBrief` &nbsp; `AI-Powered Applications` &nbsp; `Java & DSA Fundamentals`
 
 <br/>
 <br/>
@@ -386,7 +389,7 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 </div>
 
-<!-- END TECH STACK -->
+
 
 <!-- ====== PROJECTS ====== -->
 
