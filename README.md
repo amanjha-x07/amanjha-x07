@@ -402,8 +402,8 @@ I believe every challenge is an opportunity to learn something new and every sma
 
 | Project | Stack | Links |
 |---------|-------|-------|
-| 🌍 **WorldBrief** | Next.js 15, React 19, TypeScript, Tailwind CSS, Supabase | [🌐 Live](https://global-news-ai-tau.vercel.app/) · [📁 Repository](https://github.com/amanjha-x07/global-news-ai) |
-| 🤖 **StudyMate AI** | React, TypeScript, Gemini AI, Firebase, Node.js | [📁 Repository](https://github.com/amanjha-x07/studymate-ai-project) · [🌐 Live](https://studymate-ai-7tkj.onrender.com) |
+| 🌍 **WorldBrief** | Next.js 15, React 19, TypeScript, Tailwind CSS, Supabase | [🌐 Live Demo](https://global-news-ai-tau.vercel.app/) |
+| 🤖 **StudyMate AI** | React, TypeScript, Gemini AI, Firebase, Node.js | [🌐 Live Demo](https://studymate-ai-7tkj.onrender.com) |
 
 <br/>
 
