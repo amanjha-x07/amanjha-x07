@@ -123,13 +123,13 @@ The person behind the code · The work beyond the code.
 
 ## `01` — WHO I AM
 
-I'm **Aman Kumar Jha**, a **B.Tech Artificial Intelligence & Machine Learning student** interested in technology, programming, and Artificial Intelligence.
+I'm **Aman Kumar Jha**, a **B.Tech Artificial Intelligence & Machine Learning student** at **IES College of Technology, Bhopal**.
 
-I enjoy exploring how technology works and learning how to turn ideas into practical applications.
+I'm interested in building useful software, exploring Artificial Intelligence, and understanding how ideas become working applications.
 
-I'm continuously learning, experimenting, and improving my programming skills.
+My focus is on strengthening programming fundamentals while gaining practical experience through projects.
 
-**My approach is simple: Learn deeply. Build consistently. Improve every day.**
+**I learn by exploring, build by experimenting, and improve by staying consistent.**
 
 <br/>
 
@@ -139,15 +139,17 @@ I'm continuously learning, experimenting, and improving my programming skills.
 
 ```text
 PROGRAMMING       →  Python / Java
-FUNDAMENTALS      →  Programming Logic / OOP
-CORE CS           →  DSA / Operating Systems / COA
-AI & ML           →  Exploring Artificial Intelligence
-PROJECTS          →  StudyMate AI / Learning Projects
+WEB DEVELOPMENT   →  React / Next.js / TypeScript
+AI & INTEGRATION  →  Gemini API / APIs / Backend Services
+DATA & PLATFORMS  →  Supabase / PostgreSQL / Firebase
+PROJECTS          →  WorldBrief / AI-Powered Applications
 ```
 
-I enjoy exploring new technologies and building projects that help me apply what I learn.
+I'm currently building **WorldBrief**, a personalized global news platform that brings together news, technology, and AI-powered experiences.
 
-**From understanding concepts to creating practical solutions — every project is a learning experience.**
+I also keep strengthening my programming and problem-solving foundations through hands-on practice.
+
+**From learning the fundamentals to building practical applications — I believe progress comes from creating and improving.**
 
 <br/>
 
@@ -164,8 +166,8 @@ I enjoy exploring new technologies and building projects that help me apply what
 **LEARN**
 
 <sub>
-Understand the<br/>
-fundamentals.
+Build strong<br/>
+foundations.
 </sub>
 
 </td>
@@ -177,8 +179,8 @@ fundamentals.
 **EXPLORE**
 
 <sub>
-Discover new ideas<br/>
-and technologies.
+Understand tools<br/>
+and new ideas.
 </sub>
 
 </td>
@@ -190,8 +192,8 @@ and technologies.
 **BUILD**
 
 <sub>
-Turn knowledge<br/>
-into projects.
+Turn ideas into<br/>
+working projects.
 </sub>
 
 </td>
@@ -203,8 +205,8 @@ into projects.
 **IMPROVE**
 
 <sub>
-Learn from mistakes<br/>
-and grow continuously.
+Learn from feedback<br/>
+and keep refining.
 </sub>
 
 </td>
@@ -217,19 +219,17 @@ and grow continuously.
 
 ## `04` — BEYOND THE CODE
 
-For me, technology is not just about writing code.
+For me, technology is about more than writing code. It's about curiosity, creativity, problem-solving, and finding practical ways to bring ideas to life.
 
-It's about curiosity, creativity, problem-solving, and discovering new possibilities.
+Every project teaches me something new, and every challenge gives me a reason to understand things more deeply.
 
-I believe every challenge is an opportunity to learn something new and every small step contributes to bigger progress.
-
-**Think. Create. Innovate.**
+**Think clearly. Build thoughtfully. Keep moving forward.**
 
 <br/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=AE2448&center=true&vCenter=true&width=700&lines=KEEP+BUILDING.;KEEP+BREAKING.;KEEP+LEARNING.;KEEP+MOVING." alt="Keep Building"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=AE2448&center=true&vCenter=true&width=700&lines=KEEP+BUILDING.;KEEP+LEARNING.;KEEP+IMPROVING.;KEEP+MOVING." alt="Keep Building"/>
 
 </div>
 
