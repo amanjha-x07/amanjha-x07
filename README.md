@@ -20,7 +20,7 @@
 
 <br/><br/><br/>
 
-<a href="https://about-78d8rao1t-amanjha-x07.vercel.app/">
+<a href="https://about-me-peach-two.vercel.app/">
 <img src="https://img.shields.io/badge/◉%20ENTER-FFFFFF?style=for-the-badge&logoColor=000000"/>
 </a>
 
@@ -495,7 +495,7 @@ Every project teaches me something new, and every challenge gives me a reason to
 <img src="https://img.shields.io/badge/X-111113?style=for-the-badge&logo=x&logoColor=white&color=AE2448"/>
 </a>
 
-<a href="https://about-78d8rao1t-amanjha-x07.vercel.app/">
+<a href="https://about-me-peach-two.vercel.app/">
 <img src="https://img.shields.io/badge/ABOUT_ME-111113?style=for-the-badge&logo=googlechrome&logoColor=white&color=AE2448"/>
 </a>
 
