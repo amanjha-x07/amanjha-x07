@@ -403,7 +403,6 @@ I believe every challenge is an opportunity to learn something new and every sma
 | Project | Stack | Links |
 |---------|-------|-------|
 | 🌍 **WorldBrief** | Next.js 15, React 19, TypeScript, Tailwind CSS, Supabase | [🌐 Live Demo](https://global-news-ai-tau.vercel.app/) |
-| 🤖 **StudyMate AI** | React, TypeScript, Gemini AI, Firebase, Node.js | [🌐 Live Demo](https://studymate-ai-7tkj.onrender.com) |
 
 <br/>
 
@@ -418,6 +417,7 @@ I believe every challenge is an opportunity to learn something new and every sma
 |---------|-------------|------------|
 | 🐍 Python Learning | Python practice programs and command-line mini projects | [View](https://github.com/amanjha-x07/python-learning) |
 | 💻 Personal Portfolio | Personal website showcasing my profile, projects and contact links | [View](https://github.com/amanjha-x07/aman-portfolio) |
+| 🤖 StudyMate AI | AI-powered study assistant project | [🌐 Live Demo](https://studymate-ai-7tkj.onrender.com) · [Repository](https://github.com/amanjha-x07/studymate-ai-project) |
 
 </details>
 
